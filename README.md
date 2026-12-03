@@ -10,6 +10,42 @@
   <img src="https://komarev.com/ghpvc/?username=yeaseul7&style=flat-square&color=2E8BC0" alt="Profile views" />
 </p>
 
+<img src="developer-assistant.svg" alt="Developer assistant — interactive profile FAQ" width="90%" />
+
+</div>
+
+<details>
+<summary><b>01 · What is your tech stack?</b></summary>
+
+> **Assistant:** Yeaseul is a frontend developer working with React, TypeScript, JavaScript and Next.js. She also uses Node.js and Git.
+
+</details>
+
+<details>
+<summary><b>02 · What are you learning?</b></summary>
+
+> **Assistant:** Explore her engineering notes and technical learning on her [developer blog](https://yeaseul7.github.io/).
+
+</details>
+
+<details>
+<summary><b>03 · Can I see your projects?</b></summary>
+
+> **Assistant:** Browse her [public repositories](https://github.com/yeaseul7?tab=repositories) to see her work and experiments.
+
+</details>
+
+<details>
+<summary><b>04 · What have you been working on lately?</b></summary>
+
+> **Assistant:** Check her [GitHub activity](https://github.com/yeaseul7) and [blog](https://yeaseul7.github.io/) for the latest public updates.
+
+</details>
+
+<div align="center">
+<sub>Interactive FAQ · Prewritten answers, not a live AI model</sub>
+
+
 #### Tech Stack
 
 <p>
